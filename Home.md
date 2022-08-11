@@ -29,7 +29,11 @@ consistent python project creation tool. It will do the following tasks:
           file, and a suitable place to create compact EXE's with the 
           included Create_EXE.bat
 
+***
+## Bonus Demo
+Leaving all fields as they are and pressing the button will create the Demo button, where you'd have a one time D&D-esque encounter with a creature known as Mr. McCluck. All optional files are generated and this game can quickly be converted to an EXE with the proper script. Enjoy, and good luck!
 
+***
 # [v 1.2.1 update]
 I was having trouble with Conda in the v1.2, and after a bit of digging noticed I needed to update my C++ to current. If you're having similar issues, that solution may suit you as well.
 
