@@ -14,3 +14,7 @@ I would love to have a more interactive demo made for this program, one where yo
 ***
 # Program Icon
 While running this program in its native python allows for the icon to appear in the upper left corner, converting it to an EXE has somehow lost that. Researching why.
+
+***
+# Optimization
+See how much faster this program will run with Pypy and Numba, perhaps add that to the Create EXE function
